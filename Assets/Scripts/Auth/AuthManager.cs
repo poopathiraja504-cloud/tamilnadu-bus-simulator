@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace TamilNaduBusSimulator.Auth
 {
-    public sealed class AuthManager : MonoBehaviour
+    public sealed partial class AuthManager : MonoBehaviour
     {
         [SerializeField] private CognitoConfiguration configuration = new CognitoConfiguration();
 

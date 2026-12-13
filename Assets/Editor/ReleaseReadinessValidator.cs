@@ -50,7 +50,7 @@ namespace TamilNaduBusSimulator.Editor
             if (visual != null)
             {
                 int awaiting = 0;
-                foreach (VisualAssetRecord record in visual.Records)
+                foreach (VisualAssetRecord record in visual.Assets)
                 {
                     if (record != null &&
                         record.readiness != VisualAssetReadiness.ReadyForIntegration)

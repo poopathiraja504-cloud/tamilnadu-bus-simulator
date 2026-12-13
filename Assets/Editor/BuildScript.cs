@@ -12,6 +12,12 @@ public static class BuildScript
     private const string ApkOutputPath =
         OutputDirectory + "/TamilNaduBusSimulator-debug.apk";
 
+    public static void ValidateCompile()
+    {
+        Debug.Log(
+            "UNITY_COMPILE_VALIDATION_SUCCESS: assemblies loaded and compile sentinel invoked.");
+    }
+
     public static void BuildDebugApk()
     {
         if (!BuildPipeline.IsBuildTargetSupported(
@@ -35,7 +41,7 @@ public static class BuildScript
         PlayerSettings.Android.targetArchitectures =
             AndroidArchitecture.ARM64;
         PlayerSettings.SetApplicationIdentifier(
-            BuildTargetGroup.Android,
+            NamedBuildTarget.Android,
             "com.tamilnadu.bussimulator");
 
         BuildPlayerOptions options = new BuildPlayerOptions

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using TamilNaduBusSimulator.Passengers;
 using TamilNaduBusSimulator.WorldData;
+using Unity.Scripting.LifecycleManagement;
 using UnityEditor;
 using UnityEngine;
 
@@ -16,6 +17,7 @@ namespace TamilNaduBusSimulator.Editor
         private const string ManifestPath = CatalogFolder + "/WorldCatalogManifest.asset";
         private const int ExpectedDistrictCount = 38;
 
+        [NoAutoStaticsCleanup]
         private static readonly string[,] DistrictSeeds =
         {
             { "ariyalur", "Ariyalur" },
@@ -58,6 +60,7 @@ namespace TamilNaduBusSimulator.Editor
             { "virudhunagar", "Virudhunagar" }
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly SettlementRecord[] SettlementSeeds =
         {
             Settlement("ariyalur", "Ariyalur", "ariyalur", SettlementKind.Town),
@@ -122,6 +125,7 @@ namespace TamilNaduBusSimulator.Editor
             Settlement("srivaikuntam", "Srivaikuntam", "thoothukudi", SettlementKind.Town)
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly BusStandRecord[] BusStandSeeds =
         {
             BusStand("chennai-cmbt", "Chennai Mofussil Bus Terminus (CMBT)",
@@ -160,6 +164,7 @@ namespace TamilNaduBusSimulator.Editor
                 "nilgiris", "coonoor")
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly BusStopRecord[] BusStopSeeds =
         {
             BusStop("stop-avinashi", "Avinashi Bus Stop", "tiruppur", "avinashi"),
@@ -187,6 +192,7 @@ namespace TamilNaduBusSimulator.Editor
             BusStop("stop-srivaikuntam", "Srivaikuntam Bus Stop", "thoothukudi", "srivaikuntam")
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly TollGateRecord[] TollGateSeeds =
         {
             TollGate("paranur", "Paranur Toll Plaza", "chengalpattu"),
@@ -199,8 +205,10 @@ namespace TamilNaduBusSimulator.Editor
             TollGate("kappalur", "Kappalur Toll Plaza", "madurai")
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly RouteRecord[] RouteSeeds = CreateRouteSeeds();
 
+        [NoAutoStaticsCleanup]
         private static readonly RoadClassRecord[] RoadClassSeeds =
         {
             RoadClassDefinition("national-highway", "National Highway",
@@ -217,6 +225,7 @@ namespace TamilNaduBusSimulator.Editor
                 RoadClass.Bypass, 70f)
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly string[,] JunctionSeeds =
         {
             { "chennai", "Chennai route-network node (schematic)" },
@@ -225,6 +234,7 @@ namespace TamilNaduBusSimulator.Editor
             { "tirunelveli", "Tirunelveli route-network node (schematic)" }
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly PassengerArchetypeRecord[] PassengerArchetypeSeeds =
         {
             PassengerArchetype("student", PassengerType.Student, "Student", 1),
@@ -233,6 +243,7 @@ namespace TamilNaduBusSimulator.Editor
             PassengerArchetype("tourist", PassengerType.Tourist, "Tourist", 3)
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly PassengerSpawnRecord[] PassengerSpawnSeeds =
         {
             PassengerSpawn("spawn-chennai-trichy-villupuram", "chennai-trichy",
@@ -247,6 +258,7 @@ namespace TamilNaduBusSimulator.Editor
                 "stop-salem", "stop-erode", PassengerType.OfficeWorker, 1, 1)
         };
 
+        [NoAutoStaticsCleanup]
         private static readonly ConductorAnnouncementRecord[] AnnouncementSeeds =
         {
             Announcement(

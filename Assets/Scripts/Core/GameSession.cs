@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace TamilNaduBusSimulator.Core
 {
-    public sealed class GameSession : MonoBehaviour
+    public sealed partial class GameSession : MonoBehaviour
     {
         [SerializeField, Min(0)] private int passengersPerRoute = 32;
         [SerializeField, Min(0f)] private float fareRupeesPerKm = 0.9f;

@@ -9,17 +9,17 @@ namespace TamilNaduBusSimulator.Editor
         public static void Configure()
         {
             PlayerSettings.SetApplicationIdentifier(
-                BuildTargetGroup.Android,
+                NamedBuildTarget.Android,
                 "com.tamilnadu.bussimulator");
             PlayerSettings.Android.minSdkVersion =
-                AndroidSdkVersions.AndroidApiLevel23;
+                AndroidSdkVersions.AndroidApiLevel26;
             PlayerSettings.Android.targetArchitectures =
                 AndroidArchitecture.ARM64;
             PlayerSettings.SetScriptingBackend(
                 NamedBuildTarget.Android,
                 ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.androidTVCompatibility = false;
-            PlayerSettings.Android.useAPKExpansionFiles = false;
+            PlayerSettings.Android.splitApplicationBinary = false;
             PlayerSettings.MTRendering = true;
             PlayerSettings.stripEngineCode = true;
             AssetDatabase.SaveAssets();

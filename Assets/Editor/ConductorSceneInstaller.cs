@@ -47,7 +47,7 @@ namespace TamilNaduBusSimulator.Editor
 
             GameSession session = gameSystems.GetComponent<GameSession>();
             if (session == null)
-                session = UnityEngine.Object.FindObjectOfType<GameSession>(true);
+                session = UnityEngine.Object.FindAnyObjectByType<GameSession>(FindObjectsInactive.Include);
             if (session == null)
                 throw new InvalidOperationException(
                     "Bootstrap Game Systems object has no GameSession; it was not modified.");

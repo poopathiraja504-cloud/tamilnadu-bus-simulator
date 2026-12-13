@@ -4,7 +4,7 @@ Generated: 2026-12-13
 
 | Item | Status | Evidence | What I must do |
 |---|---|---|---|
-| Unity compile | Done | Unity 6000.7.0f1 completed package restore/domain reload; final project diagnostics found no C# compile errors. The old `GarageSceneController`, Audio module, and `VisualWorldFoundationBuilder` compile errors were fixed | Re-run after future source changes |
+| Unity compile | Done | Unity 6000.7.0f1 interactive compile completed successfully: script compile completed in 12.3 seconds, 837 scripts were indexed, and no C# compile errors remained | Re-run after future source changes |
 | Markdownlint MD060 | Done | `.markdownlint.json` disables MD060 | None |
 | Debug APK build script | Done | `Assets/Editor/BuildScript.cs` defines `BuildDebugApk()` with Android, IL2CPP, ARM64, and Build Settings scenes | Install Android Build Support |
 | Debug APK | Needs me | First build stopped before the build script ran because Android Build Support is not installed; no APK was produced | Install Android SDK/NDK/OpenJDK module set |

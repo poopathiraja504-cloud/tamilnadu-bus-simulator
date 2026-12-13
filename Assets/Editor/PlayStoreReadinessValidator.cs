@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEngine;
 
 namespace TamilNaduBusSimulator.Editor
@@ -13,7 +14,7 @@ namespace TamilNaduBusSimulator.Editor
         {
             var issues = new List<string>();
             string androidId =
-                PlayerSettings.GetApplicationIdentifier(BuildTargetGroup.Android);
+                PlayerSettings.GetApplicationIdentifier(NamedBuildTarget.Android);
             if (androidId != "com.tamilnadu.bussimulator")
                 issues.Add("Unexpected Android application ID: " + androidId);
             if (PlayerSettings.Android.targetArchitectures !=

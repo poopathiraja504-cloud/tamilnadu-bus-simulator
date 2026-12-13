@@ -1,5 +1,6 @@
 using System;
 using System.Runtime.InteropServices;
+using Unity.Scripting.LifecycleManagement;
 
 namespace TamilNaduBusSimulator.Infrastructure
 {
@@ -85,6 +86,7 @@ namespace TamilNaduBusSimulator.Infrastructure
 #if UNITY_EDITOR
         private static class EditorTokenStore
         {
+            [NoAutoStaticsCleanup]
             private static readonly System.Collections.Generic.Dictionary<string, string> Values =
                 new System.Collections.Generic.Dictionary<string, string>(StringComparer.Ordinal);
 

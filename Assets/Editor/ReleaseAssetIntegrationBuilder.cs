@@ -111,9 +111,9 @@ namespace TamilNaduBusSimulator.Editor
             {
                 foreach (BusRoute route in TamilNaduRouteCatalog.All)
                 {
-                    if (string.Equals(route.Origin, district,
+                    if (string.Equals(route.Origin.ToString(), district,
                             System.StringComparison.OrdinalIgnoreCase) ||
-                        string.Equals(route.Destination, district,
+                        string.Equals(route.Destination.ToString(), district,
                             System.StringComparison.OrdinalIgnoreCase))
                     {
                         yield return new TrafficLaneGraphRecord
