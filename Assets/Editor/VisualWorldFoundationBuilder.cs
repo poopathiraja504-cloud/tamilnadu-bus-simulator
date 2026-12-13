@@ -7,6 +7,7 @@ using TamilNaduBusSimulator.Domain;
 using TamilNaduBusSimulator.Garage;
 using TamilNaduBusSimulator.Traffic;
 using TamilNaduBusSimulator.UI;
+using TamilNaduBusSimulator.Vehicle;
 using TamilNaduBusSimulator.World;
 using TamilNaduBusSimulator.WorldData;
 using UnityEditor;

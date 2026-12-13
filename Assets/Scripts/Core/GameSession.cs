@@ -1,6 +1,7 @@
 using System;
 using TamilNaduBusSimulator.Domain;
 using TamilNaduBusSimulator.Infrastructure;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace TamilNaduBusSimulator.Core
@@ -14,6 +15,7 @@ namespace TamilNaduBusSimulator.Core
         private PlayerSaveStore saveStore;
         private PlayerSaveData save;
 
+        [AutoStaticsCleanup]
         public static GameSession Instance { get; private set; }
         public BusRoute ActiveRoute { get; private set; }
         public PlayerSaveData SaveData { get { return save; } }

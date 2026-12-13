@@ -32,6 +32,9 @@ namespace TamilNaduBusSimulator.Traffic
                 return true;
             if (stoppingZone == null)
                 return false;
+            if ((stoppingZone.transform.position - vehicle.transform.position).magnitude >
+                trainWarningDistanceMeters)
+                return true;
             return !stoppingZone.bounds.Contains(vehicle.transform.position);
         }
     }

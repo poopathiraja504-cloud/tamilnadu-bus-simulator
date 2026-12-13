@@ -39,6 +39,7 @@ namespace TamilNaduBusSimulator.Audio
         [SerializeField] private List<TamilNaduAudioRecord> records =
             new List<TamilNaduAudioRecord>();
 
+        public int SchemaVersion { get { return schemaVersion; } }
         public IReadOnlyList<TamilNaduAudioRecord> Records { get { return records; } }
 
         public TamilNaduAudioRecord Find(TamilNaduSoundKind kind)

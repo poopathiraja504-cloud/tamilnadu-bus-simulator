@@ -4,10 +4,10 @@ Generated: 2026-12-13
 
 | Item | Status | Evidence | What I must do |
 |---|---|---|---|
-| Unity compile | Done | Unity 6000.7.0f1 completed domain reload and assembly reload; no C# compile error remained in `Build/logs/compile.log` | Re-run after future source changes |
+| Unity compile | Done | Unity 6000.7.0f1 completed package restore/domain reload; final project diagnostics found no C# compile errors. The old `GarageSceneController`, Audio module, and `VisualWorldFoundationBuilder` compile errors were fixed | Re-run after future source changes |
 | Markdownlint MD060 | Done | `.markdownlint.json` disables MD060 | None |
 | Debug APK build script | Done | `Assets/Editor/BuildScript.cs` defines `BuildDebugApk()` with Android, IL2CPP, ARM64, and Build Settings scenes | Install Android Build Support |
-| Debug APK | Needs me | First build could not enter the build script because Android Build Support is not installed | Install Android SDK/NDK/OpenJDK module set |
+| Debug APK | Needs me | First build stopped before the build script ran because Android Build Support is not installed; no APK was produced | Install Android SDK/NDK/OpenJDK module set |
 | AAB build | Needs me | Android target support is unavailable | Install Android support, then build through the existing AAB script |
 | ARM64 verification | Placeholder | Build script requests ARM64; APK not produced or inspected | Validate with APK tooling after build |
 | Scenes | Placeholder | Only `Bootstrap.unity` exists; editor scene generator exists but generated menu scenes are not persisted | Run scene generation and verify Build Settings |

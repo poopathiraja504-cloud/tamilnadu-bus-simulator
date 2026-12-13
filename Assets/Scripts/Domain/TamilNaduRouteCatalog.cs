@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 
 namespace TamilNaduBusSimulator.Domain
 {
@@ -46,6 +47,7 @@ namespace TamilNaduBusSimulator.Domain
 
     public static class TamilNaduRouteCatalog
     {
+        [NoAutoStaticsCleanup]
         private static readonly List<BusRoute> Routes = new List<BusRoute>
         {
             new BusRoute("chennai-coimbatore", TamilNaduCity.Chennai, TamilNaduCity.Coimbatore, 505f),

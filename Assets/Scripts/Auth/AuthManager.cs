@@ -3,6 +3,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using TamilNaduBusSimulator.Infrastructure;
 using TamilNaduBusSimulator.Services;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace TamilNaduBusSimulator.Auth
@@ -17,6 +18,7 @@ namespace TamilNaduBusSimulator.Auth
         private CancellationTokenSource activeOperation;
         private int authenticationOperationVersion;
 
+        [AutoStaticsCleanup]
         public static AuthManager Instance { get; private set; }
         public AccountIdentity CurrentIdentity { get; private set; }
         public PlayerProfile CurrentProfile { get; private set; }

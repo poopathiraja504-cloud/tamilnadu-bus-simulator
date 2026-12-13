@@ -55,6 +55,7 @@ namespace TamilNaduBusSimulator.WorldData
         [SerializeField] private List<ProductionAssetRequirement> requirements =
             new List<ProductionAssetRequirement>();
 
+        public int SchemaVersion { get { return schemaVersion; } }
         public IReadOnlyList<ProductionAssetRequirement> Requirements
         {
             get { return requirements; }

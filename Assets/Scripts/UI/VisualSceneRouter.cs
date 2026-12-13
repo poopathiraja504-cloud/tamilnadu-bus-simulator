@@ -1,6 +1,7 @@
 using System;
 using System.Threading.Tasks;
 using TamilNaduBusSimulator.Core;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -17,6 +18,7 @@ namespace TamilNaduBusSimulator.UI
         public const string LoadingScene = "Loading";
         public const string BootstrapScene = "Bootstrap";
 
+        [NoAutoStaticsCleanup]
         private static string pendingScene;
 
         public static string PendingScene { get { return pendingScene; } }

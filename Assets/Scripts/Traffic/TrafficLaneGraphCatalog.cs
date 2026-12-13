@@ -28,6 +28,7 @@ namespace TamilNaduBusSimulator.Traffic
         [SerializeField] private List<TrafficLaneGraphRecord> records =
             new List<TrafficLaneGraphRecord>();
 
+        public int SchemaVersion { get { return schemaVersion; } }
         public IReadOnlyList<TrafficLaneGraphRecord> Records
         {
             get { return records; }

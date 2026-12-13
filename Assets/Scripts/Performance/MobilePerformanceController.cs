@@ -34,7 +34,7 @@ namespace TamilNaduBusSimulator.Performance
                 case MobileQualityMode.Low:
                     QualitySettings.pixelLightCount = 1;
                     QualitySettings.shadowDistance = 30f;
-                    QualitySettings.masterTextureLimit = 2;
+                    QualitySettings.globalTextureMipmapLimit = 2;
                     QualitySettings.anisotropicFiltering =
                         AnisotropicFiltering.Disable;
                     Application.targetFrameRate = lowEndTargetFrameRate;
@@ -42,7 +42,7 @@ namespace TamilNaduBusSimulator.Performance
                 case MobileQualityMode.Balanced:
                     QualitySettings.pixelLightCount = 2;
                     QualitySettings.shadowDistance = 70f;
-                    QualitySettings.masterTextureLimit = 1;
+                    QualitySettings.globalTextureMipmapLimit = 1;
                     QualitySettings.anisotropicFiltering =
                         AnisotropicFiltering.Enable;
                     Application.targetFrameRate = Mathf.Min(targetFrameRate, 60);
@@ -52,7 +52,7 @@ namespace TamilNaduBusSimulator.Performance
                     QualitySettings.pixelLightCount = 4;
                     QualitySettings.shadowDistance =
                         mode == MobileQualityMode.Ultra ? 160f : 120f;
-                    QualitySettings.masterTextureLimit = 0;
+                    QualitySettings.globalTextureMipmapLimit = 0;
                     QualitySettings.anisotropicFiltering =
                         AnisotropicFiltering.ForceEnable;
                     Application.targetFrameRate = targetFrameRate;
