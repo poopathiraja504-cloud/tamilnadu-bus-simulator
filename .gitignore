@@ -6,9 +6,18 @@
 [Bb]uilds/
 Logs/
 UserSettings/
+.vs/
+.vscode/
+.mcp.json
+.env
+node_modules/
+*.log
+*.apk
+*.aab
 
 # Signing secrets
 secrets/
+secrets/**
 *.keystore
 *.jks
 *.p12
