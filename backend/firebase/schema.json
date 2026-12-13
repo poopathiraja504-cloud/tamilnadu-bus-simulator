@@ -1,0 +1,40 @@
+{
+  "catalog": {
+    "routes": {
+      "{routeId}": {
+        "origin": "TamilNaduCity",
+        "destination": "TamilNaduCity",
+        "distanceKm": "number",
+        "contentVersion": "string",
+        "mapPackageId": "string"
+      }
+    },
+    "buses": {
+      "{busId}": {
+        "displayName": "string",
+        "market": "used|new",
+        "priceRupees": "integer",
+        "contentAddress": "string"
+      }
+    },
+    "mapPackages": {
+      "{packageId}": {
+        "district": "TamilNaduCity",
+        "version": "string",
+        "sizeBytes": "integer",
+        "sha256": "string",
+        "downloadUrl": "string"
+      }
+    }
+  },
+  "playerProfiles": {
+    "owner": "AWS Cognito sub; never stored as client-writable Firebase data",
+    "storage": "Local profile JSON in this prototype",
+    "production": "Use a Cognito-authorized backend (for example API Gateway and DynamoDB) for private profiles, wallet, and route history"
+  },
+  "firebaseScope": [
+    "Optional public route, bus, and map-package catalog reads",
+    "Optional licensed game-content object storage",
+    "No Firebase Authentication, private player data, or client writes"
+  ]
+}
