@@ -1,0 +1,472 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef9357bf78effdd41b3bf31d974412bb, type: 3}
+  m_Name: DistrictCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.DistrictCatalog
+  schemaVersion: 1
+  districts:
+  - id: ariyalur
+    displayName: Ariyalur
+    tamilName: 
+    addressablesKey: world/districts/ariyalur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chengalpattu
+    displayName: Chengalpattu
+    tamilName: 
+    addressablesKey: world/districts/chengalpattu
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chennai
+    displayName: Chennai
+    tamilName: 
+    addressablesKey: world/districts/chennai
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore
+    displayName: Coimbatore
+    tamilName: 
+    addressablesKey: world/districts/coimbatore
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: cuddalore
+    displayName: Cuddalore
+    tamilName: 
+    addressablesKey: world/districts/cuddalore
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: dharmapuri
+    displayName: Dharmapuri
+    tamilName: 
+    addressablesKey: world/districts/dharmapuri
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: dindigul
+    displayName: Dindigul
+    tamilName: 
+    addressablesKey: world/districts/dindigul
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: erode
+    displayName: Erode
+    tamilName: 
+    addressablesKey: world/districts/erode
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kallakurichi
+    displayName: Kallakurichi
+    tamilName: 
+    addressablesKey: world/districts/kallakurichi
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kancheepuram
+    displayName: Kancheepuram
+    tamilName: 
+    addressablesKey: world/districts/kancheepuram
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kanniyakumari
+    displayName: Kanniyakumari
+    tamilName: 
+    addressablesKey: world/districts/kanniyakumari
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: karur
+    displayName: Karur
+    tamilName: 
+    addressablesKey: world/districts/karur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: krishnagiri
+    displayName: Krishnagiri
+    tamilName: 
+    addressablesKey: world/districts/krishnagiri
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai
+    displayName: Madurai
+    tamilName: 
+    addressablesKey: world/districts/madurai
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: mayiladuthurai
+    displayName: Mayiladuthurai
+    tamilName: 
+    addressablesKey: world/districts/mayiladuthurai
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: nagapattinam
+    displayName: Nagapattinam
+    tamilName: 
+    addressablesKey: world/districts/nagapattinam
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: namakkal
+    displayName: Namakkal
+    tamilName: 
+    addressablesKey: world/districts/namakkal
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: nilgiris
+    displayName: The Nilgiris
+    tamilName: 
+    addressablesKey: world/districts/nilgiris
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: perambalur
+    displayName: Perambalur
+    tamilName: 
+    addressablesKey: world/districts/perambalur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: pudukkottai
+    displayName: Pudukkottai
+    tamilName: 
+    addressablesKey: world/districts/pudukkottai
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ramanathapuram
+    displayName: Ramanathapuram
+    tamilName: 
+    addressablesKey: world/districts/ramanathapuram
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ranipet
+    displayName: Ranipet
+    tamilName: 
+    addressablesKey: world/districts/ranipet
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: salem
+    displayName: Salem
+    tamilName: 
+    addressablesKey: world/districts/salem
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: sivaganga
+    displayName: Sivaganga
+    tamilName: 
+    addressablesKey: world/districts/sivaganga
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tenkasi
+    displayName: Tenkasi
+    tamilName: 
+    addressablesKey: world/districts/tenkasi
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thanjavur
+    displayName: Thanjavur
+    tamilName: 
+    addressablesKey: world/districts/thanjavur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: theni
+    displayName: Theni
+    tamilName: 
+    addressablesKey: world/districts/theni
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thoothukudi
+    displayName: Thoothukudi
+    tamilName: 
+    addressablesKey: world/districts/thoothukudi
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruchirappalli
+    displayName: Tiruchirappalli
+    tamilName: 
+    addressablesKey: world/districts/tiruchirappalli
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirunelveli
+    displayName: Tirunelveli
+    tamilName: 
+    addressablesKey: world/districts/tirunelveli
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirupathur
+    displayName: Tirupathur
+    tamilName: 
+    addressablesKey: world/districts/tirupathur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruppur
+    displayName: Tiruppur
+    tamilName: 
+    addressablesKey: world/districts/tiruppur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvallur
+    displayName: Tiruvallur
+    tamilName: 
+    addressablesKey: world/districts/tiruvallur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvannamalai
+    displayName: Tiruvannamalai
+    tamilName: 
+    addressablesKey: world/districts/tiruvannamalai
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvarur
+    displayName: Tiruvarur
+    tamilName: 
+    addressablesKey: world/districts/tiruvarur
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: vellore
+    displayName: Vellore
+    tamilName: 
+    addressablesKey: world/districts/vellore
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: viluppuram
+    displayName: Viluppuram
+    tamilName: 
+    addressablesKey: world/districts/viluppuram
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: virudhunagar
+    displayName: Virudhunagar
+    tamilName: 
+    addressablesKey: world/districts/virudhunagar
+    neighboringDistrictIds: []
+    contentStatus: 0
+    provenance:
+      sourceName: 
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

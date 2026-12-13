@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee93747cdc5e92e45b7be75e554188c6, type: 3}
+  m_Name: PassengerSpawnCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.PassengerSpawnCatalog
+  schemaVersion: 1
+  spawnRecords:
+  - id: spawn-chennai-trichy-villupuram
+    routeId: chennai-trichy
+    originStopId: stop-villupuram
+    destinationStopId: stop-perambalur
+    passengerType: 0
+    quantity: 2
+    luggagePieces: 1
+  - id: spawn-chennai-madurai-ulundurpet
+    routeId: chennai-madurai
+    originStopId: stop-ulundurpet
+    destinationStopId: stop-dindigul
+    passengerType: 1
+    quantity: 2
+    luggagePieces: 1
+  - id: spawn-coimbatore-erode-avinashi
+    routeId: coimbatore-erode
+    originStopId: stop-avinashi
+    destinationStopId: stop-perundurai
+    passengerType: 2
+    quantity: 2
+    luggagePieces: 1
+  - id: spawn-coimbatore-ooty-mettupalayam
+    routeId: coimbatore-ooty
+    originStopId: stop-mettupalayam
+    destinationStopId: stop-coonoor
+    passengerType: 3
+    quantity: 2
+    luggagePieces: 2
+  - id: spawn-chennai-coimbatore-salem
+    routeId: chennai-coimbatore
+    originStopId: stop-salem
+    destinationStopId: stop-erode
+    passengerType: 1
+    quantity: 1
+    luggagePieces: 1

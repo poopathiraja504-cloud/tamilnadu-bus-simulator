@@ -1,0 +1,453 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322275c9207c1ce4ba1113b32632d048, type: 3}
+  m_Name: BusStopCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.BusStopCatalog
+  schemaVersion: 1
+  busStops:
+  - id: stop-avinashi
+    displayName: Avinashi Bus Stop
+    districtId: tiruppur
+    settlementId: avinashi
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-avinashi
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-perundurai
+    displayName: Perundurai Bus Stop
+    districtId: erode
+    settlementId: perundurai
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-perundurai
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-srirangam
+    displayName: Srirangam Bus Stop
+    districtId: tiruchirappalli
+    settlementId: srirangam
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-srirangam
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-pollachi
+    displayName: Pollachi Bus Stop
+    districtId: coimbatore
+    settlementId: pollachi
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-pollachi
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-mettupalayam
+    displayName: Mettupalayam Bus Stop
+    districtId: coimbatore
+    settlementId: mettupalayam
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-mettupalayam
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-palani
+    displayName: Palani Bus Stop
+    districtId: dindigul
+    settlementId: palani
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-palani
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-rameswaram
+    displayName: Rameswaram Bus Stop
+    districtId: ramanathapuram
+    settlementId: rameswaram
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-rameswaram
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-paramakudi
+    displayName: Paramakudi Bus Stop
+    districtId: ramanathapuram
+    settlementId: paramakudi
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-paramakudi
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-kovilpatti
+    displayName: Kovilpatti Bus Stop
+    districtId: thoothukudi
+    settlementId: kovilpatti
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-kovilpatti
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-tiruchendur
+    displayName: Tiruchendur Bus Stop
+    districtId: thoothukudi
+    settlementId: tiruchendur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-tiruchendur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-coonoor
+    displayName: Coonoor Bus Stop
+    districtId: nilgiris
+    settlementId: coonoor
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-coonoor
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-gudalur
+    displayName: Gudalur Bus Stop
+    districtId: nilgiris
+    settlementId: gudalur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-gudalur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-thirumangalam
+    displayName: Thirumangalam Bus Stop
+    districtId: madurai
+    settlementId: thirumangalam
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-thirumangalam
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-melur
+    displayName: Melur Bus Stop
+    districtId: madurai
+    settlementId: melur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-melur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-villupuram
+    displayName: Viluppuram Bus Stop
+    districtId: viluppuram
+    settlementId: viluppuram
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-villupuram
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-ulundurpet
+    displayName: Ulundurpet Bus Stop
+    districtId: viluppuram
+    settlementId: ulundurpet
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-ulundurpet
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-attur
+    displayName: Attur Bus Stop
+    districtId: salem
+    settlementId: attur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-attur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-perambalur
+    displayName: Perambalur Bus Stop
+    districtId: perambalur
+    settlementId: perambalur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-perambalur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-dindigul
+    displayName: Dindigul Bus Stop
+    districtId: dindigul
+    settlementId: dindigul
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-dindigul
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-salem
+    displayName: Salem Bus Stop
+    districtId: salem
+    settlementId: salem
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-salem
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-erode
+    displayName: Erode Bus Stop
+    districtId: erode
+    settlementId: erode
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-erode
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-tiruppur
+    displayName: Tiruppur Bus Stop
+    districtId: tiruppur
+    settlementId: tiruppur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-tiruppur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: stop-srivaikuntam
+    displayName: Srivaikuntam Bus Stop
+    districtId: thoothukudi
+    settlementId: srivaikuntam
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    privateOperator: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stops/stop-srivaikuntam
+    contentStatus: 1
+    provenance:
+      sourceName: Starter stop index; road attachment and location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

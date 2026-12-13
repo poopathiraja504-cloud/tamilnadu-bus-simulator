@@ -1,0 +1,976 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71e0b4f8991292142a9e1d19a9141da9, type: 3}
+  m_Name: SettlementCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.SettlementCatalog
+  schemaVersion: 1
+  settlements:
+  - id: ariyalur
+    displayName: Ariyalur
+    tamilName: 
+    kind: 1
+    districtId: ariyalur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chengalpattu
+    displayName: Chengalpattu
+    tamilName: 
+    kind: 1
+    districtId: chengalpattu
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chennai
+    displayName: Chennai
+    tamilName: 
+    kind: 0
+    districtId: chennai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore
+    displayName: Coimbatore
+    tamilName: 
+    kind: 0
+    districtId: coimbatore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: cuddalore
+    displayName: Cuddalore
+    tamilName: 
+    kind: 1
+    districtId: cuddalore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: dharmapuri
+    displayName: Dharmapuri
+    tamilName: 
+    kind: 1
+    districtId: dharmapuri
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: dindigul
+    displayName: Dindigul
+    tamilName: 
+    kind: 1
+    districtId: dindigul
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: erode
+    displayName: Erode
+    tamilName: 
+    kind: 0
+    districtId: erode
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kallakurichi
+    displayName: Kallakurichi
+    tamilName: 
+    kind: 1
+    districtId: kallakurichi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kancheepuram
+    displayName: Kancheepuram
+    tamilName: 
+    kind: 1
+    districtId: kancheepuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: nagercoil
+    displayName: Nagercoil
+    tamilName: 
+    kind: 0
+    districtId: kanniyakumari
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: karur
+    displayName: Karur
+    tamilName: 
+    kind: 1
+    districtId: karur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: krishnagiri
+    displayName: Krishnagiri
+    tamilName: 
+    kind: 1
+    districtId: krishnagiri
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai
+    displayName: Madurai
+    tamilName: 
+    kind: 0
+    districtId: madurai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: mayiladuthurai
+    displayName: Mayiladuthurai
+    tamilName: 
+    kind: 1
+    districtId: mayiladuthurai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: nagapattinam
+    displayName: Nagapattinam
+    tamilName: 
+    kind: 1
+    districtId: nagapattinam
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: namakkal
+    displayName: Namakkal
+    tamilName: 
+    kind: 1
+    districtId: namakkal
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ooty
+    displayName: Ooty
+    tamilName: 
+    kind: 0
+    districtId: nilgiris
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: perambalur
+    displayName: Perambalur
+    tamilName: 
+    kind: 1
+    districtId: perambalur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: pudukkottai
+    displayName: Pudukkottai
+    tamilName: 
+    kind: 1
+    districtId: pudukkottai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ramanathapuram
+    displayName: Ramanathapuram
+    tamilName: 
+    kind: 1
+    districtId: ramanathapuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ranipet
+    displayName: Ranipet
+    tamilName: 
+    kind: 1
+    districtId: ranipet
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: salem
+    displayName: Salem
+    tamilName: 
+    kind: 0
+    districtId: salem
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kanyakumari
+    displayName: Kanyakumari
+    tamilName: 
+    kind: 1
+    districtId: kanniyakumari
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: sivaganga
+    displayName: Sivaganga
+    tamilName: 
+    kind: 1
+    districtId: sivaganga
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tenkasi
+    displayName: Tenkasi
+    tamilName: 
+    kind: 1
+    districtId: tenkasi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thanjavur
+    displayName: Thanjavur
+    tamilName: 
+    kind: 1
+    districtId: thanjavur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: theni
+    displayName: Theni
+    tamilName: 
+    kind: 1
+    districtId: theni
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thoothukudi
+    displayName: Thoothukudi
+    tamilName: 
+    kind: 0
+    districtId: thoothukudi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruchirappalli
+    displayName: Tiruchirappalli
+    tamilName: 
+    kind: 0
+    districtId: tiruchirappalli
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirunelveli
+    displayName: Tirunelveli
+    tamilName: 
+    kind: 0
+    districtId: tirunelveli
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirupathur
+    displayName: Tirupathur
+    tamilName: 
+    kind: 1
+    districtId: tirupathur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruppur
+    displayName: Tiruppur
+    tamilName: 
+    kind: 0
+    districtId: tiruppur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvallur
+    displayName: Tiruvallur
+    tamilName: 
+    kind: 1
+    districtId: tiruvallur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvannamalai
+    displayName: Tiruvannamalai
+    tamilName: 
+    kind: 1
+    districtId: tiruvannamalai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruvarur
+    displayName: Tiruvarur
+    tamilName: 
+    kind: 1
+    districtId: tiruvarur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: vellore
+    displayName: Vellore
+    tamilName: 
+    kind: 1
+    districtId: vellore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: viluppuram
+    displayName: Viluppuram
+    tamilName: 
+    kind: 1
+    districtId: viluppuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: virudhunagar
+    displayName: Virudhunagar
+    tamilName: 
+    kind: 1
+    districtId: virudhunagar
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tambaram
+    displayName: Tambaram
+    tamilName: 
+    kind: 1
+    districtId: chengalpattu
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: avadi
+    displayName: Avadi
+    tamilName: 
+    kind: 1
+    districtId: tiruvallur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: pollachi
+    displayName: Pollachi
+    tamilName: 
+    kind: 1
+    districtId: coimbatore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: mettupalayam
+    displayName: Mettupalayam
+    tamilName: 
+    kind: 1
+    districtId: coimbatore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: palani
+    displayName: Palani
+    tamilName: 
+    kind: 1
+    districtId: dindigul
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: srirangam
+    displayName: Srirangam
+    tamilName: 
+    kind: 1
+    districtId: tiruchirappalli
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: perundurai
+    displayName: Perundurai
+    tamilName: 
+    kind: 1
+    districtId: erode
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: gobichettipalayam
+    displayName: Gobichettipalayam
+    tamilName: 
+    kind: 1
+    districtId: erode
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: avinashi
+    displayName: Avinashi
+    tamilName: 
+    kind: 1
+    districtId: tiruppur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: dharapuram
+    displayName: Dharapuram
+    tamilName: 
+    kind: 1
+    districtId: tiruppur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: rameswaram
+    displayName: Rameswaram
+    tamilName: 
+    kind: 1
+    districtId: ramanathapuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: paramakudi
+    displayName: Paramakudi
+    tamilName: 
+    kind: 1
+    districtId: ramanathapuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kovilpatti
+    displayName: Kovilpatti
+    tamilName: 
+    kind: 1
+    districtId: thoothukudi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruchendur
+    displayName: Tiruchendur
+    tamilName: 
+    kind: 1
+    districtId: thoothukudi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coonoor
+    displayName: Coonoor
+    tamilName: 
+    kind: 1
+    districtId: nilgiris
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: gudalur
+    displayName: Gudalur
+    tamilName: 
+    kind: 1
+    districtId: nilgiris
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thirumangalam
+    displayName: Thirumangalam
+    tamilName: 
+    kind: 1
+    districtId: madurai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: melur
+    displayName: Melur
+    tamilName: 
+    kind: 1
+    districtId: madurai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ulundurpet
+    displayName: Ulundurpet
+    tamilName: 
+    kind: 1
+    districtId: viluppuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: attur
+    displayName: Attur
+    tamilName: 
+    kind: 1
+    districtId: salem
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: srivaikuntam
+    displayName: Srivaikuntam
+    tamilName: 
+    kind: 1
+    districtId: thoothukudi
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    contentStatus: 1
+    provenance:
+      sourceName: Starter settlement index; verify against licensed authoritative data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

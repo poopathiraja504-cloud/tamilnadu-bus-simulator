@@ -1,0 +1,49 @@
+Tamil Nadu Bus Simulator - Release Readiness Report
+
+Status: NOT PLAY STORE RELEASE READY
+
+Source completion: 95%
+Release validation completion: 20%
+
+Final source QA:
+- Fixed GarageSceneController missing Infrastructure namespace reference.
+- VS Code static Unity diagnostics report no C# errors in the project.
+- Unity batch compilation previously found one CS0246 garage namespace error, now corrected.
+- Unity domain reload, batch build, and interactive editor startup could not be completed in the current environment: Unity exits before compilation/build continues.
+
+Verified in source:
+- Authentication/Cognito/Google/cloud-save foundations remain in place.
+- World, district, route, navigation, passenger, ticket, and conductor foundations remain in place.
+- Bus exterior/interior contract, traffic lane/signal/overtake, garage ownership/purchase/sale/customization, walk, weather, day/night, audio, photo, passenger visual, and mobile performance foundations are present.
+- Addressables 5.0.0 is declared and the 5.0.0 package is resolved in Library/PackageCache.
+- Android release foundation menu is available for application ID, ARM64, IL2CPP, and Android 23+ settings.
+- Production asset manifest and release integration foundation are available.
+- Priority traffic lane graph records are available for Coimbatore, Tiruppur, Erode, and Salem routes.
+- APK/AAB editor build commands and Play Store structural validation menus are available.
+
+Blocking release items:
+- Licensed TNSTC, SETC, sleeper, omni, mini-bus, environment, passenger, and audio assets are not supplied.
+- Garage, visual, and traffic offers are intentionally gated until source, license, and approved price fields are complete.
+- The visual scene builder did not generate scene/catalog assets in the last batch invocation; Unity Editor/scene generation requires a verified interactive pass.
+- Full Unity domain reload and Play Mode validation could not be completed because the Unity Editor exited in the current environment.
+- Android APK/AAB output and Play Store signing/assets require a valid Unity Android module, signing identity, and keystore.
+- Real Coimbatore, Tiruppur, Erode, and Salem authored world scenes, lane graphs, junction data, and traffic spawn points are not present.
+- Production 3D assets, passenger assets, licensed audio, bus liveries, and route boards have not been imported.
+- The generated scene/catalog build has not been confirmed by a successful Unity domain reload.
+
+Required to reach release:
+1. Supply and license original 3D prefabs, textures, animation rigs, map/world data, and audio.
+2. Run the Visual World builder in Unity, generate the scenes/catalogs, and run the licensed-content validator.
+3. Attach the bus, environment, traffic, weather, audio, and passenger prefabs to the runtime contracts.
+4. Run Play Mode and device tests for login, save, route, conductor, boarding, drop-off, traffic, garage, and mobile performance.
+5. Configure signing, app icon, splash art, privacy policy, store listing, and Android build targets.
+
+Release integration commands:
+1. Tamil Nadu Bus Simulator/Release/Build Asset Integration Foundation
+2. Tamil Nadu Bus Simulator/Visual World/Build Visual World Foundation
+3. Tamil Nadu Bus Simulator/Visual World/Validate Licensed Visual Content
+4. Tamil Nadu Bus Simulator/Release/Generate Readiness Report
+5. Tamil Nadu Bus Simulator/Release/Validate Play Store Readiness
+6. Tamil Nadu Bus Simulator/Release/Validate and Build APK
+7. Tamil Nadu Bus Simulator/Release/Validate and Build AAB
+

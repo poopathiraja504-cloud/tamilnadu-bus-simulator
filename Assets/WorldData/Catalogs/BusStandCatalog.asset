@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1f6dd708c7b14c4ab0dd611f8fead59, type: 3}
+  m_Name: BusStandCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.BusStandCatalog
+  schemaVersion: 1
+  busStands:
+  - id: chennai-cmbt
+    displayName: Chennai Mofussil Bus Terminus (CMBT)
+    districtId: chennai
+    settlementId: chennai
+    hasLocation: 1
+    location:
+      latitude: 13.0685197
+      longitude: 80.2039836
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/chennai-cmbt
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/node/5321248890
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: coimbatore-gandhipuram
+    displayName: Gandhipuram Central Bus Stand
+    districtId: coimbatore
+    settlementId: coimbatore
+    hasLocation: 1
+    location:
+      latitude: 11.0140924
+      longitude: 76.9669404
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/coimbatore-gandhipuram
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/way/506390719
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: coimbatore-singanallur
+    displayName: Singanallur Bus Stand
+    districtId: coimbatore
+    settlementId: coimbatore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/coimbatore-singanallur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai-mattuthavani
+    displayName: M.G.R. Mattuthavani Bus Stand
+    districtId: madurai
+    settlementId: madurai
+    hasLocation: 1
+    location:
+      latitude: 9.9440908
+      longitude: 78.156043
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/madurai-mattuthavani
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/node/12882891477
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: salem-new
+    displayName: Salem New Bus Stand
+    districtId: salem
+    settlementId: salem
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/salem-new
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruchirappalli-central
+    displayName: Tiruchirappalli Central Bus Stand
+    districtId: tiruchirappalli
+    settlementId: tiruchirappalli
+    hasLocation: 1
+    location:
+      latitude: 10.7986731
+      longitude: 78.6803703
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/tiruchirappalli-central
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/way/205272990
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: tiruchirappalli-chatram
+    displayName: Chatram Bus Stand
+    districtId: tiruchirappalli
+    settlementId: tiruchirappalli
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/tiruchirappalli-chatram
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: erode-central
+    displayName: Erode Central Bus Stand
+    districtId: erode
+    settlementId: erode
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/erode-central
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruppur-central
+    displayName: Tiruppur Central Bus Stand
+    districtId: tiruppur
+    settlementId: tiruppur
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/tiruppur-central
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirunelveli-new
+    displayName: Tirunelveli New Bus Stand
+    districtId: tirunelveli
+    settlementId: tirunelveli
+    hasLocation: 1
+    location:
+      latitude: 8.7027219
+      longitude: 77.7277144
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/tirunelveli-new
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/way/179314047
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: ramanathapuram-central
+    displayName: Ramanathapuram Bus Stand
+    districtId: ramanathapuram
+    settlementId: ramanathapuram
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/ramanathapuram-central
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thoothukudi-new
+    displayName: Thoothukudi New Bus Stand
+    districtId: thoothukudi
+    settlementId: thoothukudi
+    hasLocation: 1
+    location:
+      latitude: 8.8105721
+      longitude: 78.1373609
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/thoothukudi-new
+    contentStatus: 1
+    provenance:
+      sourceName: OpenStreetMap
+      sourceUrl: https://www.openstreetmap.org/node/11906447553
+      license: Open Database License (ODbL) 1.0
+      attribution: "\xA9 OpenStreetMap contributors"
+      verifiedAtUtc: 2026-12-12
+  - id: nilgiris-ooty
+    displayName: Ooty Central Bus Stand
+    districtId: nilgiris
+    settlementId: ooty
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/nilgiris-ooty
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: nilgiris-coonoor
+    displayName: Coonoor Bus Stand
+    districtId: nilgiris
+    settlementId: coonoor
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    platformCount: 0
+    servedRouteIds: []
+    addressablesKey: world/bus-stands/nilgiris-coonoor
+    contentStatus: 1
+    provenance:
+      sourceName: Starter bus stand index; location pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

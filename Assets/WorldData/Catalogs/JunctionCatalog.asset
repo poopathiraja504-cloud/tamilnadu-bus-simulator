@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e6229576b568bf4389d76348c8a8eea, type: 3}
+  m_Name: JunctionCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.JunctionCatalog
+  schemaVersion: 1
+  junctions:
+  - id: junction-chennai-route-hub
+    displayName: Chennai route-network node (schematic)
+    districtId: chennai
+    navigationNodeId: node-settlement-chennai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedRoadIds:
+    - edge-chennai-coimbatore
+    - edge-coimbatore-chennai
+    - edge-chennai-madurai
+    - edge-madurai-chennai
+    - edge-chennai-salem
+    - edge-salem-chennai
+    - edge-chennai-trichy
+    - edge-tiruchirappalli-chennai
+    addressablesKey: world/navigation/junctions/junction-chennai-route-hub
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route hub; physical junction geometry pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: junction-coimbatore-route-hub
+    displayName: Coimbatore route-network node (schematic)
+    districtId: coimbatore
+    navigationNodeId: node-settlement-coimbatore
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedRoadIds:
+    - edge-chennai-coimbatore
+    - edge-coimbatore-chennai
+    - edge-coimbatore-erode
+    - edge-erode-coimbatore
+    - edge-coimbatore-tiruppur
+    - edge-tiruppur-coimbatore
+    - edge-coimbatore-ooty
+    - edge-ooty-coimbatore
+    addressablesKey: world/navigation/junctions/junction-coimbatore-route-hub
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route hub; physical junction geometry pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: junction-madurai-route-hub
+    displayName: Madurai route-network node (schematic)
+    districtId: madurai
+    navigationNodeId: node-settlement-madurai
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedRoadIds:
+    - edge-chennai-madurai
+    - edge-madurai-chennai
+    - edge-madurai-tirunelveli
+    - edge-tirunelveli-madurai
+    - edge-ramanathapuram-madurai
+    - edge-madurai-ramanathapuram
+    addressablesKey: world/navigation/junctions/junction-madurai-route-hub
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route hub; physical junction geometry pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: junction-tirunelveli-route-hub
+    displayName: Tirunelveli route-network node (schematic)
+    districtId: tirunelveli
+    navigationNodeId: node-settlement-tirunelveli
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedRoadIds:
+    - edge-madurai-tirunelveli
+    - edge-tirunelveli-madurai
+    - edge-thoothukudi-tirunelveli
+    - edge-tirunelveli-thoothukudi
+    addressablesKey: world/navigation/junctions/junction-tirunelveli-route-hub
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route hub; physical junction geometry pending verification
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 450a54f6006af99458c4b3d60a229ec4, type: 3}
+  m_Name: TollGateCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.TollGateCatalog
+  schemaVersion: 1
+  tollGates:
+  - id: paranur
+    displayName: Paranur Toll Plaza
+    districtId: chengalpattu
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/paranur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: vikravandi
+    displayName: Vikravandi Toll Plaza
+    districtId: viluppuram
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/vikravandi
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: sengurichi
+    displayName: Sengurichi Toll Plaza
+    districtId: kallakurichi
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/sengurichi
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: veppur
+    displayName: Veppur Toll Plaza
+    districtId: perambalur
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/veppur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: samayapuram
+    displayName: Samayapuram Toll Plaza
+    districtId: tiruchirappalli
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/samayapuram
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: vaiguntham
+    displayName: Vaiguntham Toll Plaza
+    districtId: salem
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/vaiguntham
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kaniyur
+    displayName: Kaniyur Toll Plaza
+    districtId: coimbatore
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/kaniyur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: kappalur
+    displayName: Kappalur Toll Plaza
+    districtId: madurai
+    roadEdgeId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    addressablesKey: world/toll-gates/kappalur
+    contentStatus: 1
+    provenance:
+      sourceName: Starter route toll reference; confirm against current official toll information
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

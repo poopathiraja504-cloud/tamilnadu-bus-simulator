@@ -1,0 +1,602 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ca74aa9a627b84c91bc65b8c9f67bf, type: 3}
+  m_Name: NavigationGraphCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.NavigationGraphCatalog
+  schemaVersion: 1
+  nodes:
+  - id: node-settlement-chennai
+    districtId: chennai
+    settlementId: chennai
+    junctionId: junction-chennai-route-hub
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-chennai-coimbatore
+    - edge-chennai-madurai
+    - edge-chennai-salem
+    - edge-chennai-trichy
+  - id: node-settlement-coimbatore
+    districtId: coimbatore
+    settlementId: coimbatore
+    junctionId: junction-coimbatore-route-hub
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-coimbatore-chennai
+    - edge-coimbatore-erode
+    - edge-coimbatore-tiruppur
+    - edge-coimbatore-ooty
+  - id: node-settlement-madurai
+    districtId: madurai
+    settlementId: madurai
+    junctionId: junction-madurai-route-hub
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-madurai-chennai
+    - edge-madurai-tirunelveli
+    - edge-madurai-ramanathapuram
+  - id: node-settlement-salem
+    districtId: salem
+    settlementId: salem
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-salem-chennai
+  - id: node-settlement-tiruchirappalli
+    districtId: tiruchirappalli
+    settlementId: tiruchirappalli
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-tiruchirappalli-chennai
+  - id: node-settlement-erode
+    districtId: erode
+    settlementId: erode
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-erode-coimbatore
+  - id: node-settlement-tiruppur
+    districtId: tiruppur
+    settlementId: tiruppur
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-tiruppur-coimbatore
+  - id: node-settlement-ooty
+    districtId: nilgiris
+    settlementId: ooty
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-ooty-coimbatore
+  - id: node-settlement-tirunelveli
+    districtId: tirunelveli
+    settlementId: tirunelveli
+    junctionId: junction-tirunelveli-route-hub
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-tirunelveli-madurai
+    - edge-tirunelveli-thoothukudi
+  - id: node-settlement-ramanathapuram
+    districtId: ramanathapuram
+    settlementId: ramanathapuram
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-ramanathapuram-madurai
+  - id: node-settlement-thoothukudi
+    districtId: thoothukudi
+    settlementId: thoothukudi
+    junctionId: 
+    hasLocation: 0
+    location:
+      latitude: 0
+      longitude: 0
+    connectedEdgeIds:
+    - edge-thoothukudi-tirunelveli
+  edges:
+  - id: edge-chennai-coimbatore
+    routeId: chennai-coimbatore
+    fromNodeId: node-settlement-chennai
+    toNodeId: node-settlement-coimbatore
+    roadClass: 0
+    lengthMeters: 505000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-salem
+    - stop-erode
+    - stop-perundurai
+    - stop-avinashi
+    tollGateIds:
+    - paranur
+    - sengurichi
+    - vaiguntham
+    - kaniyur
+    addressablesKey: world/navigation/edges/chennai-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-coimbatore-chennai
+    routeId: coimbatore-chennai
+    fromNodeId: node-settlement-coimbatore
+    toNodeId: node-settlement-chennai
+    roadClass: 0
+    lengthMeters: 505000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-avinashi
+    - stop-perundurai
+    - stop-erode
+    - stop-salem
+    - stop-villupuram
+    tollGateIds:
+    - kaniyur
+    - vaiguntham
+    - sengurichi
+    - paranur
+    addressablesKey: world/navigation/edges/coimbatore-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-chennai-madurai
+    routeId: chennai-madurai
+    fromNodeId: node-settlement-chennai
+    toNodeId: node-settlement-madurai
+    roadClass: 0
+    lengthMeters: 460000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-perambalur
+    - stop-dindigul
+    tollGateIds:
+    - paranur
+    - vikravandi
+    - sengurichi
+    - veppur
+    - samayapuram
+    - kappalur
+    addressablesKey: world/navigation/edges/chennai-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-madurai-chennai
+    routeId: madurai-chennai
+    fromNodeId: node-settlement-madurai
+    toNodeId: node-settlement-chennai
+    roadClass: 0
+    lengthMeters: 460000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-dindigul
+    - stop-perambalur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - kappalur
+    - samayapuram
+    - veppur
+    - sengurichi
+    - vikravandi
+    - paranur
+    addressablesKey: world/navigation/edges/madurai-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-chennai-salem
+    routeId: chennai-salem
+    fromNodeId: node-settlement-chennai
+    toNodeId: node-settlement-salem
+    roadClass: 0
+    lengthMeters: 345000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-attur
+    tollGateIds:
+    - paranur
+    - sengurichi
+    - vaiguntham
+    addressablesKey: world/navigation/edges/chennai-salem
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-salem-chennai
+    routeId: salem-chennai
+    fromNodeId: node-settlement-salem
+    toNodeId: node-settlement-chennai
+    roadClass: 0
+    lengthMeters: 345000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-attur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - vaiguntham
+    - sengurichi
+    - paranur
+    addressablesKey: world/navigation/edges/salem-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-chennai-trichy
+    routeId: chennai-trichy
+    fromNodeId: node-settlement-chennai
+    toNodeId: node-settlement-tiruchirappalli
+    roadClass: 0
+    lengthMeters: 330000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-perambalur
+    tollGateIds:
+    - paranur
+    - vikravandi
+    - sengurichi
+    - veppur
+    - samayapuram
+    addressablesKey: world/navigation/edges/chennai-trichy
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-tiruchirappalli-chennai
+    routeId: tiruchirappalli-chennai
+    fromNodeId: node-settlement-tiruchirappalli
+    toNodeId: node-settlement-chennai
+    roadClass: 0
+    lengthMeters: 330000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-perambalur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - samayapuram
+    - veppur
+    - sengurichi
+    - vikravandi
+    - paranur
+    addressablesKey: world/navigation/edges/tiruchirappalli-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-coimbatore-erode
+    routeId: coimbatore-erode
+    fromNodeId: node-settlement-coimbatore
+    toNodeId: node-settlement-erode
+    roadClass: 0
+    lengthMeters: 100000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-avinashi
+    - stop-perundurai
+    tollGateIds:
+    - kaniyur
+    addressablesKey: world/navigation/edges/coimbatore-erode
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-erode-coimbatore
+    routeId: erode-coimbatore
+    fromNodeId: node-settlement-erode
+    toNodeId: node-settlement-coimbatore
+    roadClass: 0
+    lengthMeters: 100000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-perundurai
+    - stop-avinashi
+    tollGateIds:
+    - kaniyur
+    addressablesKey: world/navigation/edges/erode-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-coimbatore-tiruppur
+    routeId: coimbatore-tiruppur
+    fromNodeId: node-settlement-coimbatore
+    toNodeId: node-settlement-tiruppur
+    roadClass: 0
+    lengthMeters: 55000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-avinashi
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/coimbatore-tiruppur
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-tiruppur-coimbatore
+    routeId: tiruppur-coimbatore
+    fromNodeId: node-settlement-tiruppur
+    toNodeId: node-settlement-coimbatore
+    roadClass: 0
+    lengthMeters: 55000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-avinashi
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/tiruppur-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-coimbatore-ooty
+    routeId: coimbatore-ooty
+    fromNodeId: node-settlement-coimbatore
+    toNodeId: node-settlement-ooty
+    roadClass: 7
+    lengthMeters: 85000
+    planningSpeedKph: 25
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-mettupalayam
+    - stop-coonoor
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/coimbatore-ooty
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-ooty-coimbatore
+    routeId: ooty-coimbatore
+    fromNodeId: node-settlement-ooty
+    toNodeId: node-settlement-coimbatore
+    roadClass: 7
+    lengthMeters: 85000
+    planningSpeedKph: 25
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-coonoor
+    - stop-mettupalayam
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/ooty-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-madurai-tirunelveli
+    routeId: madurai-tirunelveli
+    fromNodeId: node-settlement-madurai
+    toNodeId: node-settlement-tirunelveli
+    roadClass: 0
+    lengthMeters: 160000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-kovilpatti
+    tollGateIds:
+    - kappalur
+    addressablesKey: world/navigation/edges/madurai-tirunelveli
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-tirunelveli-madurai
+    routeId: tirunelveli-madurai
+    fromNodeId: node-settlement-tirunelveli
+    toNodeId: node-settlement-madurai
+    roadClass: 0
+    lengthMeters: 160000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-kovilpatti
+    tollGateIds:
+    - kappalur
+    addressablesKey: world/navigation/edges/tirunelveli-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-ramanathapuram-madurai
+    routeId: ramanathapuram-madurai
+    fromNodeId: node-settlement-ramanathapuram
+    toNodeId: node-settlement-madurai
+    roadClass: 1
+    lengthMeters: 115000
+    planningSpeedKph: 60
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-paramakudi
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/ramanathapuram-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-madurai-ramanathapuram
+    routeId: madurai-ramanathapuram
+    fromNodeId: node-settlement-madurai
+    toNodeId: node-settlement-ramanathapuram
+    roadClass: 1
+    lengthMeters: 115000
+    planningSpeedKph: 60
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-paramakudi
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/madurai-ramanathapuram
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-thoothukudi-tirunelveli
+    routeId: thoothukudi-tirunelveli
+    fromNodeId: node-settlement-thoothukudi
+    toNodeId: node-settlement-tirunelveli
+    roadClass: 0
+    lengthMeters: 55000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-srivaikuntam
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/thoothukudi-tirunelveli
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: edge-tirunelveli-thoothukudi
+    routeId: tirunelveli-thoothukudi
+    fromNodeId: node-settlement-tirunelveli
+    toNodeId: node-settlement-thoothukudi
+    roadClass: 0
+    lengthMeters: 55000
+    planningSpeedKph: 80
+    hasGeometry: 0
+    geometry: []
+    orderedBusStopIds:
+    - stop-srivaikuntam
+    tollGateIds: []
+    addressablesKey: world/navigation/edges/tirunelveli-thoothukudi
+    contentStatus: 1
+    provenance:
+      sourceName: Schematic route-derived edge; licensed road geometry pending
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

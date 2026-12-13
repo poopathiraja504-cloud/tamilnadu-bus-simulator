@@ -1,0 +1,374 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef5e96a7e4752224b8361d83a6338a2b, type: 3}
+  m_Name: WorldCatalogManifest
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.WorldCatalogManifest
+  schemaVersion: 1
+  contentVersion: 1.0.0
+  districts: {fileID: 11400000, guid: 4e1e13970adb2f34a9cc9f90d6fea593, type: 2}
+  settlements: {fileID: 11400000, guid: 228d9f8dc75e6714d8fd9befb66e41ac, type: 2}
+  villages: {fileID: 11400000, guid: 85249df8f49afa148b8acfa37766439e, type: 2}
+  busStands: {fileID: 11400000, guid: cf4bf4117b8b45047ac5a587399233e4, type: 2}
+  busStops: {fileID: 11400000, guid: b74231b17a1db56489f6ae23aae55534, type: 2}
+  tollGates: {fileID: 11400000, guid: 2b5795e1fe34bb5469f06ddca01d34dd, type: 2}
+  roadHazards: {fileID: 11400000, guid: 357c4576087eafa44b588b9e34ab1c5d, type: 2}
+  servicePois: {fileID: 11400000, guid: 5270ca86776f9d94c9c684671ac55657, type: 2}
+  routes: {fileID: 11400000, guid: 63d5df16375fc1941b719c4aa73d6b85, type: 2}
+  navigationGraph: {fileID: 11400000, guid: 265792ba77bfca7449c53698ce28807a, type: 2}
+  junctions: {fileID: 11400000, guid: 1accd42df99a2b64bba7396a298e189e, type: 2}
+  roadClasses: {fileID: 11400000, guid: c1d2924e6b8bef54d85fb337a2b314bc, type: 2}
+  passengers: {fileID: 11400000, guid: 83204006f5c783d40879218a67e02b75, type: 2}
+  passengerSpawns: {fileID: 11400000, guid: 32b463c107df0db439344d215c391a91, type: 2}
+  conductorAnnouncements: {fileID: 11400000, guid: 18b767a84d0e75942968f528d2ba8ea8, type: 2}
+  packages:
+  - id: tn-district-ariyalur
+    addressablesKey: world/districts/ariyalur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - ariyalur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-chengalpattu
+    addressablesKey: world/districts/chengalpattu
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - chengalpattu
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-chennai
+    addressablesKey: world/districts/chennai
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - chennai
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-coimbatore
+    addressablesKey: world/districts/coimbatore
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - coimbatore
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-cuddalore
+    addressablesKey: world/districts/cuddalore
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - cuddalore
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-dharmapuri
+    addressablesKey: world/districts/dharmapuri
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - dharmapuri
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-dindigul
+    addressablesKey: world/districts/dindigul
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - dindigul
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-erode
+    addressablesKey: world/districts/erode
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - erode
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-kallakurichi
+    addressablesKey: world/districts/kallakurichi
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - kallakurichi
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-kancheepuram
+    addressablesKey: world/districts/kancheepuram
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - kancheepuram
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-kanniyakumari
+    addressablesKey: world/districts/kanniyakumari
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - kanniyakumari
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-karur
+    addressablesKey: world/districts/karur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - karur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-krishnagiri
+    addressablesKey: world/districts/krishnagiri
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - krishnagiri
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-madurai
+    addressablesKey: world/districts/madurai
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - madurai
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-mayiladuthurai
+    addressablesKey: world/districts/mayiladuthurai
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - mayiladuthurai
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-nagapattinam
+    addressablesKey: world/districts/nagapattinam
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - nagapattinam
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-namakkal
+    addressablesKey: world/districts/namakkal
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - namakkal
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-nilgiris
+    addressablesKey: world/districts/nilgiris
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - nilgiris
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-perambalur
+    addressablesKey: world/districts/perambalur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - perambalur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-pudukkottai
+    addressablesKey: world/districts/pudukkottai
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - pudukkottai
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-ramanathapuram
+    addressablesKey: world/districts/ramanathapuram
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - ramanathapuram
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-ranipet
+    addressablesKey: world/districts/ranipet
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - ranipet
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-salem
+    addressablesKey: world/districts/salem
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - salem
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-sivaganga
+    addressablesKey: world/districts/sivaganga
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - sivaganga
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tenkasi
+    addressablesKey: world/districts/tenkasi
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tenkasi
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-thanjavur
+    addressablesKey: world/districts/thanjavur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - thanjavur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-theni
+    addressablesKey: world/districts/theni
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - theni
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-thoothukudi
+    addressablesKey: world/districts/thoothukudi
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - thoothukudi
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tiruchirappalli
+    addressablesKey: world/districts/tiruchirappalli
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tiruchirappalli
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tirunelveli
+    addressablesKey: world/districts/tirunelveli
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tirunelveli
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tirupathur
+    addressablesKey: world/districts/tirupathur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tirupathur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tiruppur
+    addressablesKey: world/districts/tiruppur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tiruppur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tiruvallur
+    addressablesKey: world/districts/tiruvallur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tiruvallur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tiruvannamalai
+    addressablesKey: world/districts/tiruvannamalai
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tiruvannamalai
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-tiruvarur
+    addressablesKey: world/districts/tiruvarur
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - tiruvarur
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-vellore
+    addressablesKey: world/districts/vellore
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - vellore
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-viluppuram
+    addressablesKey: world/districts/viluppuram
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - viluppuram
+    dependencyPackageIds: []
+    contentStatus: 0
+  - id: tn-district-virudhunagar
+    addressablesKey: world/districts/virudhunagar
+    minimumGameVersion: 
+    contentHash: 
+    compressedSizeBytes: 0
+    districtIds:
+    - virudhunagar
+    dependencyPackageIds: []
+    contentStatus: 0

@@ -1,0 +1,706 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 164a77bff24c77f4baffc0545064e620, type: 3}
+  m_Name: RouteCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.RouteCatalog
+  schemaVersion: 1
+  routes:
+  - id: chennai-coimbatore
+    reverseRouteId: coimbatore-chennai
+    displayName: Chennai - Coimbatore
+    originSettlementId: chennai
+    destinationSettlementId: coimbatore
+    districtIds:
+    - chennai
+    - viluppuram
+    - salem
+    - erode
+    - tiruppur
+    - coimbatore
+    majorBusStandIds:
+    - chennai-cmbt
+    - coimbatore-gandhipuram
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-salem
+    - stop-erode
+    - stop-perundurai
+    - stop-avinashi
+    tollGateIds:
+    - paranur
+    - sengurichi
+    - vaiguntham
+    - kaniyur
+    navigationEdgeIds:
+    - edge-chennai-coimbatore
+    estimatedDistanceKm: 505
+    estimatedTravelMinutes: 600
+    requiredPackageIds:
+    - tn-district-chennai
+    - tn-district-viluppuram
+    - tn-district-salem
+    - tn-district-erode
+    - tn-district-tiruppur
+    - tn-district-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore-chennai
+    reverseRouteId: chennai-coimbatore
+    displayName: Coimbatore - Chennai
+    originSettlementId: coimbatore
+    destinationSettlementId: chennai
+    districtIds:
+    - coimbatore
+    - tiruppur
+    - erode
+    - salem
+    - viluppuram
+    - chennai
+    majorBusStandIds:
+    - coimbatore-gandhipuram
+    - chennai-cmbt
+    orderedBusStopIds:
+    - stop-avinashi
+    - stop-perundurai
+    - stop-erode
+    - stop-salem
+    - stop-villupuram
+    tollGateIds:
+    - kaniyur
+    - vaiguntham
+    - sengurichi
+    - paranur
+    navigationEdgeIds:
+    - edge-coimbatore-chennai
+    estimatedDistanceKm: 505
+    estimatedTravelMinutes: 600
+    requiredPackageIds:
+    - tn-district-coimbatore
+    - tn-district-tiruppur
+    - tn-district-erode
+    - tn-district-salem
+    - tn-district-viluppuram
+    - tn-district-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chennai-madurai
+    reverseRouteId: madurai-chennai
+    displayName: Chennai - Madurai
+    originSettlementId: chennai
+    destinationSettlementId: madurai
+    districtIds:
+    - chennai
+    - viluppuram
+    - kallakurichi
+    - perambalur
+    - tiruchirappalli
+    - dindigul
+    - madurai
+    majorBusStandIds:
+    - chennai-cmbt
+    - madurai-mattuthavani
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-perambalur
+    - stop-dindigul
+    tollGateIds:
+    - paranur
+    - vikravandi
+    - sengurichi
+    - veppur
+    - samayapuram
+    - kappalur
+    navigationEdgeIds:
+    - edge-chennai-madurai
+    estimatedDistanceKm: 460
+    estimatedTravelMinutes: 540
+    requiredPackageIds:
+    - tn-district-chennai
+    - tn-district-viluppuram
+    - tn-district-kallakurichi
+    - tn-district-perambalur
+    - tn-district-tiruchirappalli
+    - tn-district-dindigul
+    - tn-district-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai-chennai
+    reverseRouteId: chennai-madurai
+    displayName: Madurai - Chennai
+    originSettlementId: madurai
+    destinationSettlementId: chennai
+    districtIds:
+    - madurai
+    - dindigul
+    - tiruchirappalli
+    - perambalur
+    - kallakurichi
+    - viluppuram
+    - chennai
+    majorBusStandIds:
+    - madurai-mattuthavani
+    - chennai-cmbt
+    orderedBusStopIds:
+    - stop-dindigul
+    - stop-perambalur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - kappalur
+    - samayapuram
+    - veppur
+    - sengurichi
+    - vikravandi
+    - paranur
+    navigationEdgeIds:
+    - edge-madurai-chennai
+    estimatedDistanceKm: 460
+    estimatedTravelMinutes: 540
+    requiredPackageIds:
+    - tn-district-madurai
+    - tn-district-dindigul
+    - tn-district-tiruchirappalli
+    - tn-district-perambalur
+    - tn-district-kallakurichi
+    - tn-district-viluppuram
+    - tn-district-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chennai-salem
+    reverseRouteId: salem-chennai
+    displayName: Chennai - Salem
+    originSettlementId: chennai
+    destinationSettlementId: salem
+    districtIds:
+    - chennai
+    - viluppuram
+    - kallakurichi
+    - salem
+    majorBusStandIds:
+    - chennai-cmbt
+    - salem-new
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-attur
+    tollGateIds:
+    - paranur
+    - sengurichi
+    - vaiguntham
+    navigationEdgeIds:
+    - edge-chennai-salem
+    estimatedDistanceKm: 345
+    estimatedTravelMinutes: 420
+    requiredPackageIds:
+    - tn-district-chennai
+    - tn-district-viluppuram
+    - tn-district-kallakurichi
+    - tn-district-salem
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: salem-chennai
+    reverseRouteId: chennai-salem
+    displayName: Salem - Chennai
+    originSettlementId: salem
+    destinationSettlementId: chennai
+    districtIds:
+    - salem
+    - kallakurichi
+    - viluppuram
+    - chennai
+    majorBusStandIds:
+    - salem-new
+    - chennai-cmbt
+    orderedBusStopIds:
+    - stop-attur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - vaiguntham
+    - sengurichi
+    - paranur
+    navigationEdgeIds:
+    - edge-salem-chennai
+    estimatedDistanceKm: 345
+    estimatedTravelMinutes: 420
+    requiredPackageIds:
+    - tn-district-salem
+    - tn-district-kallakurichi
+    - tn-district-viluppuram
+    - tn-district-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: chennai-trichy
+    reverseRouteId: tiruchirappalli-chennai
+    displayName: Chennai - Tiruchirappalli
+    originSettlementId: chennai
+    destinationSettlementId: tiruchirappalli
+    districtIds:
+    - chennai
+    - viluppuram
+    - kallakurichi
+    - perambalur
+    - tiruchirappalli
+    majorBusStandIds:
+    - chennai-cmbt
+    - tiruchirappalli-central
+    orderedBusStopIds:
+    - stop-villupuram
+    - stop-ulundurpet
+    - stop-perambalur
+    tollGateIds:
+    - paranur
+    - vikravandi
+    - sengurichi
+    - veppur
+    - samayapuram
+    navigationEdgeIds:
+    - edge-chennai-trichy
+    estimatedDistanceKm: 330
+    estimatedTravelMinutes: 390
+    requiredPackageIds:
+    - tn-district-chennai
+    - tn-district-viluppuram
+    - tn-district-kallakurichi
+    - tn-district-perambalur
+    - tn-district-tiruchirappalli
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruchirappalli-chennai
+    reverseRouteId: chennai-trichy
+    displayName: Tiruchirappalli - Chennai
+    originSettlementId: tiruchirappalli
+    destinationSettlementId: chennai
+    districtIds:
+    - tiruchirappalli
+    - perambalur
+    - kallakurichi
+    - viluppuram
+    - chennai
+    majorBusStandIds:
+    - tiruchirappalli-central
+    - chennai-cmbt
+    orderedBusStopIds:
+    - stop-perambalur
+    - stop-ulundurpet
+    - stop-villupuram
+    tollGateIds:
+    - samayapuram
+    - veppur
+    - sengurichi
+    - vikravandi
+    - paranur
+    navigationEdgeIds:
+    - edge-tiruchirappalli-chennai
+    estimatedDistanceKm: 330
+    estimatedTravelMinutes: 390
+    requiredPackageIds:
+    - tn-district-tiruchirappalli
+    - tn-district-perambalur
+    - tn-district-kallakurichi
+    - tn-district-viluppuram
+    - tn-district-chennai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore-erode
+    reverseRouteId: erode-coimbatore
+    displayName: Coimbatore - Erode
+    originSettlementId: coimbatore
+    destinationSettlementId: erode
+    districtIds:
+    - coimbatore
+    - tiruppur
+    - erode
+    majorBusStandIds:
+    - coimbatore-gandhipuram
+    - erode-central
+    orderedBusStopIds:
+    - stop-avinashi
+    - stop-perundurai
+    tollGateIds:
+    - kaniyur
+    navigationEdgeIds:
+    - edge-coimbatore-erode
+    estimatedDistanceKm: 100
+    estimatedTravelMinutes: 150
+    requiredPackageIds:
+    - tn-district-coimbatore
+    - tn-district-tiruppur
+    - tn-district-erode
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: erode-coimbatore
+    reverseRouteId: coimbatore-erode
+    displayName: Erode - Coimbatore
+    originSettlementId: erode
+    destinationSettlementId: coimbatore
+    districtIds:
+    - erode
+    - tiruppur
+    - coimbatore
+    majorBusStandIds:
+    - erode-central
+    - coimbatore-gandhipuram
+    orderedBusStopIds:
+    - stop-perundurai
+    - stop-avinashi
+    tollGateIds:
+    - kaniyur
+    navigationEdgeIds:
+    - edge-erode-coimbatore
+    estimatedDistanceKm: 100
+    estimatedTravelMinutes: 150
+    requiredPackageIds:
+    - tn-district-erode
+    - tn-district-tiruppur
+    - tn-district-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore-tiruppur
+    reverseRouteId: tiruppur-coimbatore
+    displayName: Coimbatore - Tiruppur
+    originSettlementId: coimbatore
+    destinationSettlementId: tiruppur
+    districtIds:
+    - coimbatore
+    - tiruppur
+    majorBusStandIds:
+    - coimbatore-gandhipuram
+    - tiruppur-central
+    orderedBusStopIds:
+    - stop-avinashi
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-coimbatore-tiruppur
+    estimatedDistanceKm: 55
+    estimatedTravelMinutes: 90
+    requiredPackageIds:
+    - tn-district-coimbatore
+    - tn-district-tiruppur
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tiruppur-coimbatore
+    reverseRouteId: coimbatore-tiruppur
+    displayName: Tiruppur - Coimbatore
+    originSettlementId: tiruppur
+    destinationSettlementId: coimbatore
+    districtIds:
+    - tiruppur
+    - coimbatore
+    majorBusStandIds:
+    - tiruppur-central
+    - coimbatore-gandhipuram
+    orderedBusStopIds:
+    - stop-avinashi
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-tiruppur-coimbatore
+    estimatedDistanceKm: 55
+    estimatedTravelMinutes: 90
+    requiredPackageIds:
+    - tn-district-tiruppur
+    - tn-district-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: coimbatore-ooty
+    reverseRouteId: ooty-coimbatore
+    displayName: Coimbatore - Ooty
+    originSettlementId: coimbatore
+    destinationSettlementId: ooty
+    districtIds:
+    - coimbatore
+    - nilgiris
+    majorBusStandIds:
+    - coimbatore-gandhipuram
+    - nilgiris-ooty
+    orderedBusStopIds:
+    - stop-mettupalayam
+    - stop-coonoor
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-coimbatore-ooty
+    estimatedDistanceKm: 85
+    estimatedTravelMinutes: 210
+    requiredPackageIds:
+    - tn-district-coimbatore
+    - tn-district-nilgiris
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ooty-coimbatore
+    reverseRouteId: coimbatore-ooty
+    displayName: Ooty - Coimbatore
+    originSettlementId: ooty
+    destinationSettlementId: coimbatore
+    districtIds:
+    - nilgiris
+    - coimbatore
+    majorBusStandIds:
+    - nilgiris-ooty
+    - coimbatore-gandhipuram
+    orderedBusStopIds:
+    - stop-coonoor
+    - stop-mettupalayam
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-ooty-coimbatore
+    estimatedDistanceKm: 85
+    estimatedTravelMinutes: 210
+    requiredPackageIds:
+    - tn-district-nilgiris
+    - tn-district-coimbatore
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai-tirunelveli
+    reverseRouteId: tirunelveli-madurai
+    displayName: Madurai - Tirunelveli
+    originSettlementId: madurai
+    destinationSettlementId: tirunelveli
+    districtIds:
+    - madurai
+    - thoothukudi
+    - tirunelveli
+    majorBusStandIds:
+    - madurai-mattuthavani
+    - tirunelveli-new
+    orderedBusStopIds:
+    - stop-kovilpatti
+    tollGateIds:
+    - kappalur
+    navigationEdgeIds:
+    - edge-madurai-tirunelveli
+    estimatedDistanceKm: 160
+    estimatedTravelMinutes: 210
+    requiredPackageIds:
+    - tn-district-madurai
+    - tn-district-thoothukudi
+    - tn-district-tirunelveli
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirunelveli-madurai
+    reverseRouteId: madurai-tirunelveli
+    displayName: Tirunelveli - Madurai
+    originSettlementId: tirunelveli
+    destinationSettlementId: madurai
+    districtIds:
+    - tirunelveli
+    - thoothukudi
+    - madurai
+    majorBusStandIds:
+    - tirunelveli-new
+    - madurai-mattuthavani
+    orderedBusStopIds:
+    - stop-kovilpatti
+    tollGateIds:
+    - kappalur
+    navigationEdgeIds:
+    - edge-tirunelveli-madurai
+    estimatedDistanceKm: 160
+    estimatedTravelMinutes: 210
+    requiredPackageIds:
+    - tn-district-tirunelveli
+    - tn-district-thoothukudi
+    - tn-district-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: ramanathapuram-madurai
+    reverseRouteId: madurai-ramanathapuram
+    displayName: Ramanathapuram - Madurai
+    originSettlementId: ramanathapuram
+    destinationSettlementId: madurai
+    districtIds:
+    - ramanathapuram
+    - madurai
+    majorBusStandIds:
+    - ramanathapuram-central
+    - madurai-mattuthavani
+    orderedBusStopIds:
+    - stop-paramakudi
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-ramanathapuram-madurai
+    estimatedDistanceKm: 115
+    estimatedTravelMinutes: 165
+    requiredPackageIds:
+    - tn-district-ramanathapuram
+    - tn-district-madurai
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: madurai-ramanathapuram
+    reverseRouteId: ramanathapuram-madurai
+    displayName: Madurai - Ramanathapuram
+    originSettlementId: madurai
+    destinationSettlementId: ramanathapuram
+    districtIds:
+    - madurai
+    - ramanathapuram
+    majorBusStandIds:
+    - madurai-mattuthavani
+    - ramanathapuram-central
+    orderedBusStopIds:
+    - stop-paramakudi
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-madurai-ramanathapuram
+    estimatedDistanceKm: 115
+    estimatedTravelMinutes: 165
+    requiredPackageIds:
+    - tn-district-madurai
+    - tn-district-ramanathapuram
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: thoothukudi-tirunelveli
+    reverseRouteId: tirunelveli-thoothukudi
+    displayName: Thoothukudi - Tirunelveli
+    originSettlementId: thoothukudi
+    destinationSettlementId: tirunelveli
+    districtIds:
+    - thoothukudi
+    - tirunelveli
+    majorBusStandIds:
+    - thoothukudi-new
+    - tirunelveli-new
+    orderedBusStopIds:
+    - stop-srivaikuntam
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-thoothukudi-tirunelveli
+    estimatedDistanceKm: 55
+    estimatedTravelMinutes: 90
+    requiredPackageIds:
+    - tn-district-thoothukudi
+    - tn-district-tirunelveli
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 
+  - id: tirunelveli-thoothukudi
+    reverseRouteId: thoothukudi-tirunelveli
+    displayName: Tirunelveli - Thoothukudi
+    originSettlementId: tirunelveli
+    destinationSettlementId: thoothukudi
+    districtIds:
+    - tirunelveli
+    - thoothukudi
+    majorBusStandIds:
+    - tirunelveli-new
+    - thoothukudi-new
+    orderedBusStopIds:
+    - stop-srivaikuntam
+    tollGateIds: []
+    navigationEdgeIds:
+    - edge-tirunelveli-thoothukudi
+    estimatedDistanceKm: 55
+    estimatedTravelMinutes: 90
+    requiredPackageIds:
+    - tn-district-tirunelveli
+    - tn-district-thoothukudi
+    contentStatus: 1
+    provenance:
+      sourceName: Prototype corridor estimate; verify against licensed routable road data
+      sourceUrl: 
+      license: 
+      attribution: 
+      verifiedAtUtc: 

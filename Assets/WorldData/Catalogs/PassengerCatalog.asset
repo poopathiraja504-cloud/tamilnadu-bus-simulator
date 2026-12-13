@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8cbeda64de3cf8419551805c2a9065d, type: 3}
+  m_Name: PassengerCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TamilNaduBusSimulator.WorldData.PassengerCatalog
+  schemaVersion: 1
+  archetypes:
+  - id: student
+    type: 0
+    displayName: Student
+    maximumLuggagePieces: 1
+    addressablesKey: world/passengers/student
+  - id: office-worker
+    type: 1
+    displayName: Office Worker
+    maximumLuggagePieces: 2
+    addressablesKey: world/passengers/office-worker
+  - id: villager
+    type: 2
+    displayName: Villager
+    maximumLuggagePieces: 2
+    addressablesKey: world/passengers/villager
+  - id: tourist
+    type: 3
+    displayName: Tourist
+    maximumLuggagePieces: 3
+    addressablesKey: world/passengers/tourist
