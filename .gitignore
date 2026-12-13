@@ -1,0 +1,19 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+Logs/
+UserSettings/
+
+# Signing secrets
+secrets/
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Unity local
+*.csproj
+*.sln
